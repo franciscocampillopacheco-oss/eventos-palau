@@ -1173,4 +1173,76 @@ DESCRIPTION:Quirónsalud · Cóctel · Seguridad externa (4 vigilantes · 8
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:3d61c2d5bed7322d3d0f@eventos-palau
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Madrid:20261211T193000
+DTEND;TZID=Europe/Madrid:20261211T200000
+SUMMARY:OmniAccess · Cena de Navidad · Copa de bienvenida (145 pax)
+LOCATION:Hall Menorca
+DESCRIPTION:Cóctel · 19:30–20:00\nPax: 145 pax\nSala: Hall Menorca\nCat
+ ering manager: Ana Riera\nCóctel · 1 copa por persona\n⚠ Copa de bienv
+ enida con 145 pax y cena con 176: confirmar.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OmniAccess · Cena de Navidad · Copa de bienvenida (145 pax)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f2271d5ffaa8fec36136@eventos-palau
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Madrid:20261211T200000
+DTEND;TZID=Europe/Madrid:20261211T220000
+SUMMARY:OmniAccess · Cena de Navidad · Cena de Navidad · Menú 2 (176 pa
+ x)
+LOCATION:Hall Menorca
+DESCRIPTION:Cena · 20:00–22:00\nPax: 176 pax\nSala: Hall Menorca\nCateri
+ ng manager: Ana Riera\nBanquete · 141 carne · 30 pescado · 5 vegano · 
+ Brindis con cava\n⚠ Alérgenos comunicados: gluten/celiaquía 4 (una tam
+ bién lactosa) · lactosa\, nata y mantequilla 3 (incluida la anterior) ·
+  frutos secos 2 (una evita también fresas y otra melocotón) · huevo 1 
+ · marisco y crustáceos 1 · soja 1. Los empleados lo dirán a los camare
+ ros el día de la cena. El BEO no trae la composición del menú vegano (5
+  pax): confirmar.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OmniAccess · Cena de Navidad · Cena de Navidad · Menú 2 (17
+ 6 pax)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f260da717cf863889c40@eventos-palau
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Madrid:20261211T220000
+DTEND;TZID=Europe/Madrid:20261212T000000
+SUMMARY:OmniAccess · Cena de Navidad · Barra libre 2 h + banda (176 pax)
+LOCATION:Sala Palma
+DESCRIPTION:Open bar · 22:00–00:00\nPax: 176 pax\nSala: Sala Palma + Roo
+ ftop Palma\nCatering manager: Ana Riera\nBanda de música en directo
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OmniAccess · Cena de Navidad · Barra libre 2 h + banda (176 p
+ ax)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:82768bdb71e76d03667c@eventos-palau
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Madrid:20261212T000000
+DTEND;TZID=Europe/Madrid:20261212T020000
+SUMMARY:OmniAccess · Cena de Navidad · Copas de pago + DJ (176 pax)
+LOCATION:Sala Palma
+DESCRIPTION:Open bar · 00:00–02:00\nPax: 176 pax\nSala: Sala Palma + Roo
+ ftop Palma\nCatering manager: Ana Riera\nPago individual · Combinados 10 
+ € · cerveza/refresco 4 €\n⚠ Tras la barra libre\, copas de pago dir
+ ecto. Fin de fiesta a las 02:00.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OmniAccess · Cena de Navidad · Copas de pago + DJ (176 pax)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
