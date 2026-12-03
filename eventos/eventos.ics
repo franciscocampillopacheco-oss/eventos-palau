@@ -25,133 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:eb879e88519ea7441dc4@eventos-palau
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Madrid:20261118T070000
-DTEND;TZID=Europe/Madrid:20261118T190000
-SUMMARY:SUSE 2026 · Coffee Station ELYXR (10 pax)
-LOCATION:Elyxr Café
-DESCRIPTION:Café permanente · 07:00–19:00\nPax: 10 pax\nSala: ELYXR –
-  Orga Team\nCatering manager: Ana Riera\n⚠ El BEO pone 07:00–19:00 per
- o la composición dice «a partir de las 08:00 h»: confirmar hora de inic
- io con Conference
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:SUSE 2026 · Coffee Station ELYXR (10 pax)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ebe08289b71b8873bc00@eventos-palau
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Madrid:20261118T120000
-DTEND;TZID=Europe/Madrid:20261118T140000
-SUMMARY:SUSE 2026 · Almuerzo staff ELYXR (10 pax)
-LOCATION:Elyxr Café
-DESCRIPTION:Almuerzo · 12:00–14:00\nPax: 10 pax\nSala: ELYXR – Orga Te
- am\nCatering manager: Ana Riera\nMenú 5 · miércoles
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:SUSE 2026 · Almuerzo staff ELYXR (10 pax)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:88c45c93729e8cde8a0f@eventos-palau
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Madrid:20261118T070000
-DTEND;TZID=Europe/Madrid:20261118T190000
-SUMMARY:SUSE 2026 · Bebidas permanente VIP (10 pax)
-LOCATION:Inca
-DESCRIPTION:Bebidas · 07:00–19:00\nPax: 10 pax\nSala: Sala Inca (VIPs)\n
- Catering manager: Ana Riera\nTodo vajilla
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:SUSE 2026 · Bebidas permanente VIP (10 pax)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:e5983b49eccbc5d2ba94@eventos-palau
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Madrid:20261118T080000
-DTEND;TZID=Europe/Madrid:20261118T200000
-SUMMARY:SUSE 2026 · Fruta variada · distribución general (15 band.)
-LOCATION:Varias salas (Palau)
-DESCRIPTION:Fruta · 08:00–20:00\nPax: 15 band.\nSala: Repartida por Pala
- u\nCatering manager: Ana Riera\n15 bandejas · Fruta sin pelar: plátanos\
- , manzanas\, peras y uvas · Horario de la línea (sala Facturación + Exc
- lusividad)\n⚠ Repartidas por el Palau (cocina). Horario tomado de la lí
- nea del BEO (08:00–20:00)
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:SUSE 2026 · Fruta variada · distribución general (15 band.)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:397a9f9cfc31ecceada7@eventos-palau
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Madrid:20261118T100000
-DTEND;TZID=Europe/Madrid:20261118T103000
-SUMMARY:SUSE 2026 · Coffee Break AM (750 pax)
-LOCATION:EXPO
-DESCRIPTION:Coffee break · 10:00–10:30\nPax: 750 pax\nSala: Zona EXPO\nC
- atering manager: Ana Riera\nMenú 3 · Bambú / biodegradable · Cambio: a
- ntes 11:00–11:30 (BEO)\n⚠ Alérgenos: cartelito con símbolo en todos 
- los buffets\, cócteles y coffee breaks. Menús especiales en el punto baj
- o Mezzanine Hotel (tótem): tarjeta naranja = sin gluten\, azul = sin lact
- osa\, roja = alergia/intolerancia. El listado Excel de dietas especiales n
- o viene en el PDF: pedirlo a Conference.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:SUSE 2026 · Coffee Break AM (750 pax)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:1810feed5e039b52a54c@eventos-palau
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Madrid:20261118T123000
-DTEND;TZID=Europe/Madrid:20261118T140000
-SUMMARY:SUSE 2026 · Almuerzo buffet (750 pax)
-LOCATION:EXPO\, Mezzanine Mallorca
-DESCRIPTION:Almuerzo · 12:30–14:00\nPax: 750 pax\nSala: EXPO 1+2 · bar 
- y postres en Mezzanine Mallorca\nCatering manager: Ana Riera\nPlatos bamb
- ú · Vaso cristal · Cubiertos metal\n⚠ Alérgenos: cartelito con símb
- olo en todos los buffets\, cócteles y coffee breaks. Menús especiales en
-  el punto bajo Mezzanine Hotel (tótem): tarjeta naranja = sin gluten\, az
- ul = sin lactosa\, roja = alergia/intolerancia. El listado Excel de dietas
-  especiales no viene en el PDF: pedirlo a Conference.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:SUSE 2026 · Almuerzo buffet (750 pax)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:1d46e884739759704d93@eventos-palau
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Madrid:20261118T160000
-DTEND;TZID=Europe/Madrid:20261118T163000
-SUMMARY:SUSE 2026 · Coffee Break PM (750 pax)
-LOCATION:EXPO
-DESCRIPTION:Coffee break · 16:00–16:30\nPax: 750 pax\nSala: Zona EXPO\nC
- atering manager: Ana Riera\nMenú 1 · Bambú / biodegradable\n⚠ Alérge
- nos: cartelito con símbolo en todos los buffets\, cócteles y coffee brea
- ks. Menús especiales en el punto bajo Mezzanine Hotel (tótem): tarjeta n
- aranja = sin gluten\, azul = sin lactosa\, roja = alergia/intolerancia. El
-  listado Excel de dietas especiales no viene en el PDF: pedirlo a Conferen
- ce.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:SUSE 2026 · Coffee Break PM (750 pax)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:070ed0f65ceab3d8dbf0@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261119T070000
 DTEND;TZID=Europe/Madrid:20261119T190000
 SUMMARY:SUSE 2026 · Coffee Station ELYXR (10 pax)
@@ -168,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7df91fc3601ce69e66b0@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261119T123000
 DTEND;TZID=Europe/Madrid:20261119T143000
 SUMMARY:SUSE 2026 · Almuerzo staff ELYXR (10 pax)
@@ -183,7 +58,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f3b9d699f9c8e1ac5f48@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261119T070000
 DTEND;TZID=Europe/Madrid:20261119T190000
 SUMMARY:SUSE 2026 · Bebidas permanente VIP (10 pax)
@@ -198,7 +73,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:02425a9b05ea8667cbbf@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261119T080000
 DTEND;TZID=Europe/Madrid:20261119T200000
 SUMMARY:SUSE 2026 · Fruta variada · distribución general (15 band.)
@@ -216,7 +91,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:792ff5d78c2d4b6cf081@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261119T103000
 DTEND;TZID=Europe/Madrid:20261119T110000
 SUMMARY:SUSE 2026 · Coffee Break AM (750 pax)
@@ -236,7 +111,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f75f877e02c381e43c07@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261119T130000
 DTEND;TZID=Europe/Madrid:20261119T143000
 SUMMARY:SUSE 2026 · Almuerzo buffet (750 pax)
@@ -256,7 +131,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a57342e83538e6178d35@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261119T160000
 DTEND;TZID=Europe/Madrid:20261119T163000
 SUMMARY:SUSE 2026 · Coffee Break PM (750 pax)
@@ -275,26 +150,8 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:499efa1119b30ff7e52c@eventos-palau
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Madrid:20261118T080000
-DTEND;TZID=Europe/Madrid:20261118T200000
-SUMMARY:SUSE 2026 · Botellines de agua mineral (1.470 botellines (previsi
- ón) · MOD.1)
-LOCATION:Varias salas (Palau)
-DESCRIPTION:Bebidas · 08:00–20:00\nPax: 1.470 botellines (previsión) ·
-  MOD.1\nSala: Repartidos por el Palau\nCatering manager: Ana Riera\n1\,50 
- € / botellín · Horario de la línea (sala Facturación + Exclusividad)
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:SUSE 2026 · Botellines de agua mineral (1.470 botellines (prev
- isión) · MOD.1)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:739c9f5d1ae85cc475eb@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261119T080000
 DTEND;TZID=Europe/Madrid:20261119T200000
 SUMMARY:SUSE 2026 · Botellines de agua mineral (2.088 botellines (previsi
@@ -312,7 +169,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fd4961dc6c5bd82034ff@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261120T140000
 DTEND;TZID=Europe/Madrid:20261120T153000
 SUMMARY:Almuerzo GEBC · Almuerzo de trabajo 1 (24 pax)
@@ -333,7 +190,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b14c337f4c5856a66509@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261120T093000
 DTEND;TZID=Europe/Madrid:20261120T100000
 SUMMARY:HUB7 · Redeia · Coffee Break dulce · Menú 3 (19 pax)
@@ -349,7 +206,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6feb12a50c8747fc9fe6@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261123T163000
 DTEND;TZID=Europe/Madrid:20261123T213000
 SUMMARY:Nautalia · Roche (23 nov) · Coffee Break permanente KM0 (19 pax)
@@ -368,7 +225,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:24ec06f1dc72c48176b4@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261125T090000
 DTEND;TZID=Europe/Madrid:20261125T170000
 SUMMARY:Hapag Lloyd · Recordati (SWP) · Coffee permanente backstage · Sw
@@ -386,7 +243,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:91e00f2a5875c7c189a3@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261126T080000
 DTEND;TZID=Europe/Madrid:20261126T160000
 SUMMARY:Hapag Lloyd · Recordati (SWP) · Coffee permanente backstage · Sw
@@ -404,7 +261,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:67a71dc51bb71f15b4eb@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261126T163000
 DTEND;TZID=Europe/Madrid:20261126T170000
 SUMMARY:Hapag Lloyd · Recordati (SWP) · PM coffee break · Sweet & Savory
@@ -422,7 +279,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f63f1f82ac03777fa542@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261127T110000
 DTEND;TZID=Europe/Madrid:20261127T113000
 SUMMARY:Hapag Lloyd · Recordati (SWP) · AM coffee break · Sweet & Savory
@@ -441,7 +298,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:efdb975b9a7ee5f7f877@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261128T143000
 DTEND;TZID=Europe/Madrid:20261128T160000
 SUMMARY:OCB · L'Aferrada · Cóctel · Menú 2 (150 pax)
@@ -459,7 +316,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b356d9aa1968dac6a28e@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261203T083000
 DTEND;TZID=Europe/Madrid:20261203T090000
 SUMMARY:Air Europa · Convención de ventas · Coffee break líquido (125 p
@@ -476,7 +333,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fea1b09bc314c91046ca@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261203T110000
 DTEND;TZID=Europe/Madrid:20261203T113000
 SUMMARY:Air Europa · Convención de ventas · Coffee break dulce y salado 
@@ -498,7 +355,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4b9cbe1b799480117d09@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261203T134500
 DTEND;TZID=Europe/Madrid:20261203T151500
 SUMMARY:Air Europa · Convención de ventas · Lunch buffet de trabajo 2 (1
@@ -521,7 +378,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:488c052b19db794f6a74@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261204T090000
 DTEND;TZID=Europe/Madrid:20261204T093000
 SUMMARY:Air Europa · Convención de ventas · Coffee break líquido (110 p
@@ -538,7 +395,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2ac07f849ceb1fead78c@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261204T110000
 DTEND;TZID=Europe/Madrid:20261204T113000
 SUMMARY:Air Europa · Convención de ventas · Coffee break dulce y salado 
@@ -561,7 +418,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:47521bec12d43170cdf6@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261204T130000
 DTEND;TZID=Europe/Madrid:20261204T143000
 SUMMARY:Air Europa · Convención de ventas · Cocktail 1 (83 pax)
@@ -581,23 +438,8 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:30f96bc1b4f84c518687@eventos-palau
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Madrid:20261211T230000
-DTEND;TZID=Europe/Madrid:20261212T000000
-SUMMARY:Quirónsalud · Cóctel · Tickets de copas (1200 pax)
-LOCATION:EXPO
-DESCRIPTION:Open bar · 23:00–23:59\nPax: 1200 pax\nSala: EXPO 1+2\nCater
- ing manager: Ana Riera
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Quirónsalud · Cóctel · Tickets de copas (1200 pax)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:2cdd73cab46e81559c0d@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261218T190000
 DTEND;TZID=Europe/Madrid:20261218T210000
 SUMMARY:Hospital Sant Joan de Déu · Navidad · Barra libre 2 horas (433 p
@@ -614,7 +456,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fe57dee369841624d47a@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261124T151500
 DTEND;TZID=Europe/Madrid:20261124T161500
 SUMMARY:Cepheid · Cóctel 3 sin alcohol (+ suplemento grupo pequeño) (10 
@@ -635,7 +477,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:59041f80ecb3a41ce63a@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261125T090000
 DTEND;TZID=Europe/Madrid:20261125T170000
 SUMMARY:EY · BCD UK · Coffee break permanente dulce y salado (36 pax)
@@ -652,7 +494,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8b015386b7438674d67e@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261125T123000
 DTEND;TZID=Europe/Madrid:20261125T131500
 SUMMARY:EY · BCD UK · Business lunch (36 pax)
@@ -668,7 +510,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:46ebfdcda05a07b3c2e2@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261126T090000
 DTEND;TZID=Europe/Madrid:20261126T175000
 SUMMARY:EY · BCD UK · Coffee break permanente dulce y salado (35 pax)
@@ -686,7 +528,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fb356e351fa1142d8eff@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261126T120000
 DTEND;TZID=Europe/Madrid:20261126T124500
 SUMMARY:EY · BCD UK · Business lunch (35 pax)
@@ -703,7 +545,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f482ab3655038dea47a0@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261127T090000
 DTEND;TZID=Europe/Madrid:20261127T131500
 SUMMARY:EY · BCD UK · Coffee break permanente dulce y salado (36 pax)
@@ -721,7 +563,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bebe641d1b52869c5fb9@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261127T131500
 DTEND;TZID=Europe/Madrid:20261127T140000
 SUMMARY:EY · BCD UK · Cocktail lunch (30 pax)
@@ -740,7 +582,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:33250c6218e117797a3c@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261129T072000
 DTEND;TZID=Europe/Madrid:20261129T080000
 SUMMARY:Elecciones Ecuador 2026 · Coffee break dulce-salado AM (33 pax)
@@ -758,7 +600,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2fcdb1b1c1b100926d63@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261129T130000
 DTEND;TZID=Europe/Madrid:20261129T150000
 SUMMARY:Elecciones Ecuador 2026 · Light standing buffet (staff) (33 pax)
@@ -776,7 +618,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7b786a8a59768d095a34@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261129T180000
 DTEND;TZID=Europe/Madrid:20261129T190000
 SUMMARY:Elecciones Ecuador 2026 · Merienda-cena (bocadillo) (33 pax)
@@ -792,7 +634,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:65d9459ea9dbad928137@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261129T150000
 DTEND;TZID=Europe/Madrid:20261129T230000
 SUMMARY:Elecciones Ecuador 2026 · Coffee break líquido permanente PM (33 
@@ -811,7 +653,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e45cf5d1241acab5c17f@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261201T120000
 DTEND;TZID=Europe/Madrid:20261201T130000
 SUMMARY:Plus Voyages · Clariane · Almuerzo de trabajo 2 · Menú 2 (17 pa
@@ -831,7 +673,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8ed6588c98e7086484d2@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261201T153000
 DTEND;TZID=Europe/Madrid:20261201T160000
 SUMMARY:Plus Voyages · Clariane · Coffee break dulce 2 (17 pax)
@@ -846,7 +688,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:343521ba5cd7117105fb@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261130T120000
 DTEND;TZID=Europe/Madrid:20261130T123000
 SUMMARY:Tot Destins Viatges · Coffee break dulce y salado · Menú 1 (50 p
@@ -866,7 +708,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:48b1977f4cf8ebd1c4d6@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261126T190000
 DTEND;TZID=Europe/Madrid:20261126T193000
 SUMMARY:Iberdrola · Balantia · Copa de cava de bienvenida (50 pax)
@@ -882,7 +724,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fb5f33543c92632392f6@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261126T210000
 DTEND;TZID=Europe/Madrid:20261126T233000
 SUMMARY:Iberdrola · Balantia · Cóctel · Menú 3 (50 pax)
@@ -900,7 +742,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fc3ae467e2780f318699@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261126T223000
 DTEND;TZID=Europe/Madrid:20261126T233000
 SUMMARY:Iberdrola · Balantia · Extensión de bebidas 1 hora (50 pax)
@@ -917,7 +759,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eba6eeaaf93198ed7048@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261201T090000
 DTEND;TZID=Europe/Madrid:20261201T130000
 SUMMARY:EuroConsult M&A · Coffee break permanente dulce y salado · Menú 
@@ -934,7 +776,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bf0c075f1d5143d41950@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261203T114500
 DTEND;TZID=Europe/Madrid:20261203T121500
 SUMMARY:Audifarma · Coffee break dulce 3 (50 pax)
@@ -950,7 +792,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5cab5031f55c2152dfc8@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261203T140000
 DTEND;TZID=Europe/Madrid:20261203T153000
 SUMMARY:Audifarma · Cóctel 1 (50 pax)
@@ -966,7 +808,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d036941c84574a9a42f2@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261205T110000
 DTEND;TZID=Europe/Madrid:20261205T200000
 SUMMARY:Rata Market · Servicio de enfermería (1 enfermería)
@@ -982,7 +824,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:418e1cf4bec0b86bc7fb@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261206T110000
 DTEND;TZID=Europe/Madrid:20261206T200000
 SUMMARY:Rata Market · Servicio de enfermería (1 enfermería)
@@ -998,7 +840,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e4a7c98acf322849f05b@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261207T110000
 DTEND;TZID=Europe/Madrid:20261207T200000
 SUMMARY:Rata Market · Servicio de enfermería (1 enfermería)
@@ -1014,7 +856,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8f486ff3e39eb602921a@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261208T110000
 DTEND;TZID=Europe/Madrid:20261208T200000
 SUMMARY:Rata Market · Servicio de enfermería (1 enfermería)
@@ -1030,7 +872,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b9b41b338b0e37a934c9@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261212T190000
 DTEND;TZID=Europe/Madrid:20261212T194500
 SUMMARY:Dakari Juniper · Cena de Navidad · Vino español (257 pax)
@@ -1051,7 +893,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3e95e367c1c041c0736d@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261212T221500
 DTEND;TZID=Europe/Madrid:20261213T000000
 SUMMARY:Dakari Juniper · Cena de Navidad · Cena de Navidad (257 pax)
@@ -1072,7 +914,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fb352a15f032ef013353@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261212T183000
 DTEND;TZID=Europe/Madrid:20261213T043000
 SUMMARY:Dakari Juniper · Cena de Navidad · Seguridad Eulen (1 vigilante) 
@@ -1093,7 +935,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:906a585fdee45e269f5d@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261213T000000
 DTEND;TZID=Europe/Madrid:20261213T020000
 SUMMARY:Dakari Juniper · Cena de Navidad · Barra libre (257 pax)
@@ -1108,7 +950,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6209630c39df81939ba6@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261213T020000
 DTEND;TZID=Europe/Madrid:20261213T040000
 SUMMARY:Dakari Juniper · Cena de Navidad · Bebida con ticket (257 pax)
@@ -1129,7 +971,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:787a3d25d2e33cb9af26@eventos-palau
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261213T030000
 DTEND;TZID=Europe/Madrid:20261213T040000
 SUMMARY:Dakari Juniper · Cena de Navidad · Recena (120 pax)
@@ -1139,6 +981,195 @@ DESCRIPTION:Servicio · 03:00–04:00\nPax: 120 pax\nSala: Sala Palma + Roo
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Dakari Juniper · Cena de Navidad · Recena (120 pax)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1519982a2d14025faae7@eventos-palau
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Madrid:20261210T120000
+DTEND;TZID=Europe/Madrid:20261210T160000
+SUMMARY:Cercle d'Economia de Mallorca · Comida coloquio · Comida coloquio
+  · Menú Chef Choice (24 pax)
+LOCATION:Portixol 2
+DESCRIPTION:Almuerzo · 12:00–16:00\nPax: 24 pax\nSala: Portixol 2\nCater
+ ing manager: Nora Navares\nCabaret · Menú Chef Choice\n⚠ Alergias/into
+ lerancias (BEO): 1 pax acelgas y remolacha\; 1 pax no carne ni pescado\; 1
+  pax intolerante a la lactosa. Depósito pendiente 840 € (concesión de 
+ crédito puntual OK Dirección).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cercle d'Economia de Mallorca · Comida coloquio · Comida colo
+ quio · Menú Chef Choice (24 pax)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7df35be69a99d1b0e36f@eventos-palau
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Madrid:20261209T210000
+DTEND;TZID=Europe/Madrid:20261209T223000
+SUMMARY:El Corte Inglés · Estée Lauder · Cóctel · Menú 2 (75 pax)
+LOCATION:Portopi
+DESCRIPTION:Cóctel · 21:00–22:30\nPax: 75 pax\nSala: Portopi\nCatering 
+ manager: Nora Navares\nMenú 2 · Bodega I incluida\n⚠ Alérgenos e into
+ lerancias: el BEO no indica ninguno (confirmar con Conference).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:El Corte Inglés · Estée Lauder · Cóctel · Menú 2 (75 pax
+ )
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1f025acbf43e5216b251@eventos-palau
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Madrid:20261210T115000
+DTEND;TZID=Europe/Madrid:20261210T121000
+SUMMARY:El Corte Inglés · Estée Lauder · Coffee break dulce y salado ·
+  Menú 3 (45 pax)
+LOCATION:Portopi
+DESCRIPTION:Coffee break · 11:50–12:10\nPax: 45 pax\nSala: Portopi\nCate
+ ring manager: Nora Navares\nMenú 3\n⚠ Alérgenos e intolerancias: el BE
+ O no indica ninguno (confirmar con Conference).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:El Corte Inglés · Estée Lauder · Coffee break dulce y salad
+ o · Menú 3 (45 pax)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d4c9f928272d01b98f3d@eventos-palau
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Madrid:20261210T203000
+DTEND;TZID=Europe/Madrid:20261210T223000
+SUMMARY:El Corte Inglés · Estée Lauder · Cóctel · Menú 2 (75 pax)
+LOCATION:Portopi
+DESCRIPTION:Cóctel · 20:30–22:30\nPax: 75 pax\nSala: Portopi\nCatering 
+ manager: Nora Navares\nMenú 2 · Bodega I incluida\n⚠ Alérgenos e into
+ lerancias: el BEO no indica ninguno (confirmar con Conference).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:El Corte Inglés · Estée Lauder · Cóctel · Menú 2 (75 pax
+ )
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20c399b9b453ed698229@eventos-palau
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Madrid:20261211T185000
+DTEND;TZID=Europe/Madrid:20261211T191000
+SUMMARY:El Corte Inglés · Estée Lauder · Coffee break dulce y salado ·
+  Menú 3 (35 pax)
+LOCATION:Portopi
+DESCRIPTION:Coffee break · 18:50–19:10\nPax: 35 pax\nSala: Portopi\nCate
+ ring manager: Nora Navares\nMenú 3\n⚠ Alérgenos e intolerancias: el BE
+ O no indica ninguno (confirmar con Conference).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:El Corte Inglés · Estée Lauder · Coffee break dulce y salad
+ o · Menú 3 (35 pax)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ed02a0aaa74ff24325a4@eventos-palau
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Madrid:20261211T140000
+DTEND;TZID=Europe/Madrid:20261211T153000
+SUMMARY:Miranza · Comida de Navidad · Almuerzo de Navidad · Menú 1 (48 
+ pax)
+LOCATION:Restaurante Trasluz
+DESCRIPTION:Almuerzo · 14:00–15:30\nPax: 48 pax\nSala: Restaurante Trasl
+ uz\nCatering manager: Nora Navares\nBanquete: 6 mesas de 8 pax · Trasluz 
+ cerrado en exclusiva · Brindis con cava\n⚠ Horas: la sala del BEO es 13
+ :30–16:00 y el servicio 14:00–15:30. Pax: cabecera 48\; menú general 
+ 47 pax (31 carrillera + 15 merluza = 46) + 1 vegano: confirmar el reparto.
+  Sin alérgenos indicados. Peana para derivar huéspedes a The Level si pi
+ den F&B a partir de las 12h.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Miranza · Comida de Navidad · Almuerzo de Navidad · Menú 1 
+ (48 pax)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9d4401bee5263fbebcd2@eventos-palau
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Madrid:20261211T160000
+DTEND;TZID=Europe/Madrid:20261211T180000
+SUMMARY:Miranza · Comida de Navidad · Barra libre Silver + DJ (48 pax)
+LOCATION:Restaurante Trasluz
+DESCRIPTION:Open bar · 16:00–18:00\nPax: 48 pax\nSala: Restaurante Trasl
+ uz\nCatering manager: Nora Navares\nSilver · Servicio DJ contratado\n⚠ 
+ DJ delante de la barra de camareros\; SSTT: prever toma eléctrica.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Miranza · Comida de Navidad · Barra libre Silver + DJ (48 pax
+ )
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:199a9b19c81b74c3df50@eventos-palau
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Madrid:20261211T200000
+DTEND;TZID=Europe/Madrid:20261211T223000
+SUMMARY:Quirónsalud · Cóctel · Cóctel Quirón (cena de Navidad) (1000 
+ pax)
+LOCATION:EXPO\, Mezzanine Hotel
+DESCRIPTION:Cóctel · 20:00–22:30\nPax: 1000 pax\nSala: EXPO 1+2\nCateri
+ ng manager: Ana Riera\nCóctel 100 mesas altas · Control de acceso con QR
+  y pulsera · Corner sin gluten en Mezzanine Hotel\n⚠ Se calcula que una
+ s 100 pax llegarán tarde (22:30–23:00): fríos y calientes también en 
+ la Mezzanine del HOTEL (1ª planta)\, con mesas de banquete y sillas y una
+  estación sin gluten como reserva (cartel de AICO). Empieza el cóctel a 
+ las 20:30 y los calientes salen a las 21:20. Alérgenos: solo el corner si
+ n gluten. 20:00 apertura de puertas\; 19:30 llegada de personal y briefing
+ .
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quirónsalud · Cóctel · Cóctel Quirón (cena de Navidad) (1
+ 000 pax)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:35474bddee449f0c4aaa@eventos-palau
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Madrid:20261211T223000
+DTEND;TZID=Europe/Madrid:20261212T000000
+SUMMARY:Quirónsalud · Cóctel · Barra libre de pago · tickets de copa (
+ 1200 pax)
+LOCATION:EXPO
+DESCRIPTION:Open bar · 22:30–03:00\nPax: 1200 pax\nSala: EXPO 1+2\nCater
+ ing manager: Ana Riera\nActuación de grupo musical + DJ · 1ª copa con t
+ icket\n⚠ El BEO pide 1.200 tickets de 1ª copa. Consumiciones de pago di
+ recto por los asistentes. Fin de fiesta a las 03:00 (la línea de tiempo s
+ e corta a las 24:00).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quirónsalud · Cóctel · Barra libre de pago · tickets de co
+ pa (1200 pax)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b80350fef77a82be98ee@eventos-palau
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Madrid:20261211T193000
+DTEND;TZID=Europe/Madrid:20261212T000000
+SUMMARY:Quirónsalud · Cóctel · Seguridad externa (4 vigilantes · 8 h)
+LOCATION:EXPO
+DESCRIPTION:Servicio · 19:30–03:30\nPax: 4 vigilantes · 8 h\nSala: EXPO
+  1+2\nCatering manager: Ana Riera\nServicio contratado
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quirónsalud · Cóctel · Seguridad externa (4 vigilantes · 8
+  h)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
