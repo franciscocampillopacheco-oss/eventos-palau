@@ -204,7 +204,7 @@ const menPorPax=m=>m.modo==="cada"?1/(m.v||1):m.v;
 
 /* ===== Estado ===== */
 const S={tab:ls("fichasTab")||"rellenar",q:"",fam:"",est:"",dia:null};
-let FICHAS=[],MENAJE=MENAJE_DEF.slice(),RECIP=RECIP_DEF.slice(),EVD=null,PROX={},CARGA="";
+let FICHAS=[],MENAJE=MENAJE_DEF.slice(),RECIP=RECIP_DEF.slice(),EVD=null,PROX={},CARGA="",ACT="";
 
 /* ===== Carga de fichas ===== */
 function deFilas(cab,filas){
@@ -219,11 +219,13 @@ function deFilas(cab,filas){
 }
 async function cargarFichas(){
   try{
-    if(SCRIPT_URL){const r=await fetch(SCRIPT_URL,{cache:"no-store"});const d=await r.json();
-      FICHAS=deFilas(d.cab,d.filas);if(d.menaje&&d.menaje.length)MENAJE=d.menaje;if(d.recipientes&&d.recipientes.length)RECIP=d.recipientes}
-    else{const t=await (await fetch(gviz("FICHAS"),{cache:"no-store"})).text();const rows=csvParse(t);FICHAS=deFilas(rows[0],rows.slice(1))}
+    const r=await fetch("datos.json?v="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;const d=await r.json();const H=d.hojas;
+    FICHAS=deFilas(H.FICHAS[0],H.FICHAS.slice(1));
+    const lista=k=>(H[k]||[]).slice(1).map(x=>String(x[0]||"").trim()).filter(Boolean);
+    if(lista("MENAJE").length)MENAJE=lista("MENAJE");if(lista("RECIPIENTES").length)RECIP=lista("RECIPIENTES");
+    ACT=d.actualizado||"";
     ls("fichasCache",JSON.stringify({FICHAS:FICHAS.map(f=>({...f,re:f.re?f.re.source:null})),MENAJE,RECIP}));
-    CARGA="Fichas leídas de la hoja «Ratios cocina» a las "+new Date().toLocaleTimeString("es-ES",{hour:"2-digit",minute:"2-digit"})+".";
+    CARGA="Fichas actualizadas el "+ACT+". Lo que guardéis aparece aquí cuando se vuelque la hoja.";
   }catch(e){
     try{const c=JSON.parse(ls("fichasCache")||"null");if(c){FICHAS=c.FICHAS.map(f=>({...f,re:f.re?new RegExp(f.re,"i"):null}));MENAJE=c.MENAJE;RECIP=c.RECIP}}catch(e2){}
     CARGA="Sin conexión con la hoja: enseño las últimas fichas guardadas en este móvil.";

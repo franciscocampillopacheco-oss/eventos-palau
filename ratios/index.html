@@ -191,7 +191,7 @@ tacos:[
   {n:"Guacamole",t:"g",q:15}]],
  ["Acompañamientos",["Nachos","Salsa queso","Queso mozzarella","Mezclum","Cebolla morada","Limas","Frijoles","Jalapeño rodaja","Nata agria","Fajitas / tacos","Tabasco","Maíz"].map(n=>({n,t:"g",q:null}))]
 ]};
-/* ===== Ratios en vivo desde la hoja de Google «Ratios cocina» ===== */
+/* ===== Ratios desde datos.json (volcado de la hoja «Ratios cocina» de Claude) ===== */
 const HOJA_ID="1-GO7YcM6SICnqdsl-Vph-_7fMe2QWso-zmfqXgwgMWk";
 const HOJAS={buffet:"BUFFET",cocktail:"COCKTAIL",tacos:"ESTACION TACOS",coffee:"COFFEE BREAK"};
 const MEN={buffet:[],cocktail:[],tacos:[],coffee:[]};
@@ -234,7 +234,7 @@ function aplicarHoja(lista,rows){
     if(!resto&&nm===nm.toUpperCase()&&/[A-ZÁÉÍÓÚÑ]/.test(nm)){sec=n;continue}
     if(usadas.has(r))continue;
     const u=normN(r[2]);let t=null,un="";
-    if(/^g\b/.test(u))t="g";else if(/^und/.test(u))t="u";else if(/^racion/.test(u))t="r";
+    if(/^g\b/.test(u))t="g";else if(/^und/.test(u))t="u";else if(/^rac/.test(u))t="r";
     else if(/linea/.test(u)){t="linea";un=u.split("/")[0].trim()}
     if(!t||!sec)continue;
     if(DATA[lista].some(([,its])=>its.some(x=>normN(x.n)===normN(n))))continue;
@@ -247,15 +247,12 @@ function aplicarHoja(lista,rows){
   }
 }
 async function cargarHoja(){
-  let ok=0;
-  await Promise.all(Object.entries(HOJAS).map(async([lista,hoja])=>{
-    try{const r=await fetch(`https://docs.google.com/spreadsheets/d/${HOJA_ID}/gviz/tq?tqx=out:csv&headers=0&sheet=${encodeURIComponent(hoja)}`,{cache:"no-store"});
-      if(!r.ok)throw 0;const t=await r.text();const rows=csvParse(t);aplicarHoja(lista,rows);ok++;
-      try{localStorage.setItem("ratiosHoja_"+lista,t)}catch(e){}}
-    catch(e){try{const t=localStorage.getItem("ratiosHoja_"+lista);if(t)aplicarHoja(lista,csvParse(t))}catch(e2){}}
-  }));
-  const hm=new Date().toLocaleTimeString("es-ES",{hour:"2-digit",minute:"2-digit"});
-  HOJA_ESTADO=ok?`Ratios leídos de la hoja de Google a las ${hm}.`:"Sin conexión con la hoja de Google: uso los últimos ratios guardados.";
+  let d=null,ok=false;
+  try{const r=await fetch("datos.json?v="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;d=await r.json();ok=true;
+    try{localStorage.setItem("ratiosDatos",JSON.stringify(d))}catch(e){}}
+  catch(e){try{d=JSON.parse(localStorage.getItem("ratiosDatos")||"null")}catch(e2){}}
+  if(d&&d.hojas)for(const [lista,hoja] of Object.entries(HOJAS)){const rows=d.hojas[hoja];if(rows)aplicarHoja(lista,rows)}
+  HOJA_ESTADO=d?(ok?`Ratios actualizados el ${d.actualizado}.`:`Sin conexión: uso los ratios guardados (${d.actualizado}).`):"Sin conexión: uso los ratios de la app.";
   const pe=document.getElementById("hojaEstado");if(pe)pe.textContent=HOJA_ESTADO;
   render();
 }
