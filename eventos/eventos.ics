@@ -1205,68 +1205,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2b456d00b9fadeb7bb53@eventos-palau
 DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Madrid:20270706T103000
-DTEND;TZID=Europe/Madrid:20270706T110000
-SUMMARY:EDULEARN 2027 · PREVISTO (repetidor\, según BEO 2026) · Coffee B
- reak Palau HAL MENORCA + SALA PALMA (530 pax)
-LOCATION:Hall Menorca
-DESCRIPTION:Coffee break · 10:30–11:00\nPax: 530 pax\nSala: Hall Menorca
- \nCatering manager: Ana Riera\nPREVISTO – copia BEO 2026\n⚠ Previsión
-  añadida a mano: copia del BEO de EDULEARN 2026 (28–30 jun)\, porque es
-  cliente repetidor. Horas\, pax\, salas y menús a confirmar cuando llegue
-  el BEO 2027\, que lo sustituye entero.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:EDULEARN 2027 · PREVISTO (repetidor\, según BEO 2026) · Coff
- ee Break Palau HAL MENORCA + SALA PALMA (530 pax)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ebb5546ef19681b4df18@eventos-palau
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Madrid:20270706T134500
-DTEND;TZID=Europe/Madrid:20270706T150000
-SUMMARY:EDULEARN 2027 · PREVISTO (repetidor\, según BEO 2026) · Expo - L
- unch (620 pax)
-LOCATION:EXPO
-DESCRIPTION:Almuerzo · 13:45–15:00\nPax: 620 pax\nSala: Expo 1+2\nCateri
- ng manager: Ana Riera\nPREVISTO – copia BEO 2026 · Buffet\n⚠ Previsi
- ón añadida a mano: copia del BEO de EDULEARN 2026 (28–30 jun)\, porque
-  es cliente repetidor. Horas\, pax\, salas y menús a confirmar cuando lle
- gue el BEO 2027\, que lo sustituye entero.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:EDULEARN 2027 · PREVISTO (repetidor\, según BEO 2026) · Expo
-  - Lunch (620 pax)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ff4a1373b2a93ecc61df@eventos-palau
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Madrid:20270706T164500
-DTEND;TZID=Europe/Madrid:20270706T171500
-SUMMARY:EDULEARN 2027 · PREVISTO (repetidor\, según BEO 2026) · Coffee B
- reak Palau HAL MENORCA + SALA PALMA (360 pax)
-LOCATION:Hall Menorca
-DESCRIPTION:Coffee break · 16:45–17:15\nPax: 360 pax\nSala: Hall Menorca
- \nCatering manager: Ana Riera\nPREVISTO – copia BEO 2026\n⚠ Previsión
-  añadida a mano: copia del BEO de EDULEARN 2026 (28–30 jun)\, porque es
-  cliente repetidor. Horas\, pax\, salas y menús a confirmar cuando llegue
-  el BEO 2027\, que lo sustituye entero.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:EDULEARN 2027 · PREVISTO (repetidor\, según BEO 2026) · Coff
- ee Break Palau HAL MENORCA + SALA PALMA (360 pax)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:9d04d13f50dfa6f2f475@eventos-palau
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Madrid:20270707T100000
-DTEND;TZID=Europe/Madrid:20270707T103000
+DTSTART;TZID=Europe/Madrid:20270706T100000
+DTEND;TZID=Europe/Madrid:20270706T103000
 SUMMARY:EDULEARN 2027 · PREVISTO (repetidor\, según BEO 2026) · Coffee B
  reak Palau HAL MENORCA + SALA PALMA (470 pax)
 LOCATION:Hall Menorca
@@ -1283,10 +1223,10 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:7914ab52fde7e663533f@eventos-palau
+UID:ebb5546ef19681b4df18@eventos-palau
 DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Madrid:20270707T134500
-DTEND;TZID=Europe/Madrid:20270707T150000
+DTSTART;TZID=Europe/Madrid:20270706T134500
+DTEND;TZID=Europe/Madrid:20270706T150000
 SUMMARY:EDULEARN 2027 · PREVISTO (repetidor\, según BEO 2026) · Expo - L
  unch (590 pax)
 LOCATION:EXPO
@@ -1303,10 +1243,10 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fa4a82857ab567422f5f@eventos-palau
+UID:ff4a1373b2a93ecc61df@eventos-palau
 DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Madrid:20270707T164500
-DTEND;TZID=Europe/Madrid:20270707T171500
+DTSTART;TZID=Europe/Madrid:20270706T164500
+DTEND;TZID=Europe/Madrid:20270706T171500
 SUMMARY:EDULEARN 2027 · PREVISTO (repetidor\, según BEO 2026) · Coffee B
  reak Palau HAL MENORCA + SALA PALMA (280 pax)
 LOCATION:Hall Menorca
@@ -1323,10 +1263,10 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:caf1989949e0f421b125@eventos-palau
+UID:dda702a765ae073343a7@eventos-palau
 DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Madrid:20270707T200000
-DTEND;TZID=Europe/Madrid:20270707T223000
+DTSTART;TZID=Europe/Madrid:20270706T200000
+DTEND;TZID=Europe/Madrid:20270706T223000
 SUMMARY:EDULEARN 2027 · PREVISTO (repetidor\, según BEO 2026) · Cocktail
   Palma (? pax a confirmar)
 LOCATION:Rooftop Palau
