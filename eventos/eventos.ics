@@ -828,12 +828,12 @@ SUMMARY:OmniAccess · Cena de Navidad · Cena de Navidad · Menú 2 (176 pa
 LOCATION:Hall Menorca
 DESCRIPTION:Cena · 20:00–22:00\nPax: 176 pax\nSala: Hall Menorca\nCateri
  ng manager: Ana Riera\nBanquete · 141 carne · 30 pescado · 5 vegano · 
- Brindis con cava\n⚠ Alérgenos comunicados: gluten/celiaquía 4 (una tam
- bién lactosa) · lactosa\, nata y mantequilla 3 (incluida la anterior) ·
-  frutos secos 2 (una evita también fresas y otra melocotón) · huevo 1 
- · marisco y crustáceos 1 · soja 1. Los empleados lo dirán a los camare
- ros el día de la cena. El BEO no trae la composición del menú vegano (5
-  pax): confirmar.
+ Brindis con cava\n⚠ MOD 1: añadido el menú vegano (5 pax). Alérgenos 
+ comunicados: gluten/celiaquía 4 (una también lactosa) · lactosa\, nata 
+ y mantequilla 3 (incluida la anterior) · frutos secos 2 (una evita tambi
+ én fresas y otra melocotón) · huevo 1 · marisco y crustáceos 1 · soj
+ a 1. El BEO remite a un Excel adjunto con el desglose. Los empleados lo di
+ rán a los camareros el día de la cena.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:OmniAccess · Cena de Navidad · Cena de Navidad · Menú 2 (17
