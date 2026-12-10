@@ -998,16 +998,16 @@ DTSTAMP:20261210T000000Z
 DTSTART;TZID=Europe/Madrid:20261216T193000
 DTEND;TZID=Europe/Madrid:20261216T210000
 SUMMARY:GEBC · Cena de Navidad · Llegada de asistentes · bebida de pago 
- (72 pax)
+ (74 pax)
 LOCATION:Portixol 2
-DESCRIPTION:Servicio · 19:30–21:00\nPax: 72 pax\nSala: Portixol 2\nCater
+DESCRIPTION:Servicio · 19:30–21:00\nPax: 74 pax\nSala: Portixol 2\nCater
  ing manager: Marta Cerezales\nPago directo\n⚠ Asiste el alcalde de Palma
  : llegada entre las 20:00 y las 20:30 (otra nota del BEO dice 20:00). Si p
  iden beber antes de la cena\, pago directo.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GEBC · Cena de Navidad · Llegada de asistentes · bebida de p
- ago (72 pax)
+ ago (74 pax)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -1016,17 +1016,17 @@ UID:3cd097acbbaec14cac52@eventos-palau
 DTSTAMP:20261210T000000Z
 DTSTART;TZID=Europe/Madrid:20261216T210000
 DTEND;TZID=Europe/Madrid:20261216T223000
-SUMMARY:GEBC · Cena de Navidad · Cena de Navidad · Menú 1 (72 pax)
+SUMMARY:GEBC · Cena de Navidad · Cena de Navidad · Menú 1 (74 pax)
 LOCATION:Portixol 2
-DESCRIPTION:Cena · 21:00–22:30\nPax: 72 pax\nSala: Portixol 2\nCatering 
- manager: Marta Cerezales\nBanquete · Mesas redondas de 8 pax · Brindis c
- on cava\n⚠ Elecciones incompletas: 33 carne + 18 pescado = 51 de 72\; el
-  resto\, pendiente. 1 pax (pescado) alérgica a la canela. El perfil del B
- EO dice 70 asistentes y la cena 72. De 22:30 a 23:00\, copas de pago direc
- to\; después de las 23:00\, ofrecerles bajar a Arado.
+DESCRIPTION:Cena · 21:00–22:30\nPax: 74 pax\nSala: Portixol 2\nCatering 
+ manager: Marta Cerezales\nBanquete · 52 carne · 22 pescado · Mesas de 8
+  y 9 pax · Brindis con cava\n⚠ MOD 1: sube de 72 a 74 pax y elecciones 
+ cerradas (52 carne + 22 pescado). «Puede que se añadan 3 personas más l
+ ast minute». 1 pax (pescado) alérgica a la canela. De 22:30 a 23:00\, co
+ pas de pago directo\; después de las 23:00\, ofrecerles bajar a Arado.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:GEBC · Cena de Navidad · Cena de Navidad · Menú 1 (72 pax)
+DESCRIPTION:GEBC · Cena de Navidad · Cena de Navidad · Menú 1 (74 pax)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
