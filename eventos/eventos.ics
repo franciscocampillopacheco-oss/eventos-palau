@@ -959,6 +959,25 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:6a6f8f2a8d03f81ce576@eventos-palau
+DTSTAMP:20261216T000000Z
+DTSTART;TZID=Europe/Madrid:20261222T143000
+DTEND;TZID=Europe/Madrid:20261222T163000
+SUMMARY:Talento Balear · Cercle d'Economia · Almuerzo coloquio · Menú C
+ hef Choice (57 pax)
+LOCATION:Portixol 2
+DESCRIPTION:Almuerzo · 14:30–16:30\nPax: 57 pax\nSala: Portixol 2\nCater
+ ing manager: Nora Navares\nCabaret · Presidencia 4 pax\n⚠ 1 superalergi
+ a al gluten y trazas (hablado con Patri: se le sirve pollo de principal). 
+ 1 sin gluten. 1 sin carne ni pescado.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Talento Balear · Cercle d'Economia · Almuerzo coloquio · Men
+ ú Chef Choice (57 pax)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:0a5ac522bcf6698dd227@eventos-palau
 DTSTAMP:20261216T000000Z
 DTSTART;TZID=Europe/Madrid:20270704T133000
