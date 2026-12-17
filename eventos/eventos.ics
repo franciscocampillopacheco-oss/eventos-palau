@@ -964,16 +964,17 @@ DTSTAMP:20261217T000000Z
 DTSTART;TZID=Europe/Madrid:20261222T143000
 DTEND;TZID=Europe/Madrid:20261222T163000
 SUMMARY:Talento Balear · Cercle d'Economia · Almuerzo coloquio · Menú C
- hef Choice (57 pax)
+ hef Choice (66 pax)
 LOCATION:Portixol 2
-DESCRIPTION:Almuerzo · 14:30–16:30\nPax: 57 pax\nSala: Portixol 2\nCater
- ing manager: Nora Navares\nCabaret · Presidencia 4 pax\n⚠ 1 superalergi
- a al gluten y trazas (hablado con Patri: se le sirve pollo de principal). 
- 1 sin gluten. 1 sin carne ni pescado.
+DESCRIPTION:Almuerzo · 14:30–16:30\nPax: 66 pax\nSala: Portixol 2\nCater
+ ing manager: Nora Navares\nCabaret · Presidencia 4 pax\n⚠ MOD 1 (17/12)
+ : pasa de 57 a 66 pax (cabaret de 53 a 62). Alergias: 1 superalergia al gl
+ uten y trazas (hablado con Patri: se le sirve pollo de principal). 1 sin g
+ luten. 1 sin carne ni pescado.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Talento Balear · Cercle d'Economia · Almuerzo coloquio · Men
- ú Chef Choice (57 pax)
+ ú Chef Choice (66 pax)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
