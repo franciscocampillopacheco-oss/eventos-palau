@@ -60,6 +60,14 @@
   .tab.on{background:var(--ink);border-color:var(--ink);color:var(--paper)}
 
   main{max-width:680px;margin:0 auto;padding:16px 12px 70px}
+  /* ordenador: cuadrante y semana a lo ancho para ver los 7 días sin desplazar */
+  @media (min-width:1000px){
+    body.v-cuadrante main,body.v-semana main{max-width:min(1400px,96vw)}
+    body.v-cuadrante table.cua{min-width:0;table-layout:fixed}
+    body.v-cuadrante .pn{width:150px;min-width:150px}
+    body.v-cuadrante .cel{min-width:0}
+    body.v-semana .tlinner{min-width:0}
+  }
 
   /* ---------- vista lista ---------- */
   .day{margin-bottom:20px;scroll-margin-top:190px}
@@ -231,7 +239,7 @@
   })();
 </script>
 </head>
-<body>
+<body class="v-cuadrante">
 
 <header>
   <div class="hw-bats" aria-hidden="true"><span>🦇</span><span>🦇</span><span>🦇</span></div>
@@ -668,6 +676,8 @@ function enlazarNav(){
 
 function setView(v){
   view = v;
+  document.body.classList.remove('v-cuadrante','v-semana','v-lista');
+  document.body.classList.add('v-'+v);
   document.getElementById('tab-cuadrante').classList.toggle('on', v==='cuadrante');
   document.getElementById('tab-semana').classList.toggle('on', v==='semana');
   document.getElementById('tab-lista').classList.toggle('on', v==='lista');
